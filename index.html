@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b16">
+  <title>Starfall — Arcade Shooter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <a class="wordmark" href="#" aria-label="Starfall home"><span class="brand-mark">✦</span> STARFALL</a>
+      <div class="top-note"><span class="live-dot"></span> ARCADE MODE <span class="top-divider">/</span> 001</div>
+      <button class="sound-button" id="soundButton" aria-label="Toggle sound" title="Toggle sound">♫ <span>SOUND</span></button>
+    </header>
+
+    <section class="game-layout" aria-label="Starfall arcade game">
+      <aside class="side-panel left-panel">
+        <div class="eyebrow">MISSION BRIEF</div>
+        <h1>Defend<br>the <span>stars.</span></h1>
+        <p class="intro">The swarm is closing in. Take aim, keep moving, and see how long you can hold the line.</p>
+        <div class="control-card">
+          <div class="eyebrow">CONTROLS</div>
+          <div class="control-row"><span class="keycap">←</span><span class="keycap">→</span><span>MOVE</span></div>
+          <div class="control-row"><span class="keycap wide">SPACE</span><span>FIRE</span></div>
+          <div class="control-row"><span class="keycap">P</span><span>PAUSE</span></div>
+          <div class="touch-hint">ON MOBILE: DRAG TO MOVE · TAP TO FIRE</div>
+        </div>
+        <div class="best-score"><span class="eyebrow">PERSONAL BEST</span><strong id="bestScore">000000</strong></div>
+      </aside>
+
+      <div class="cabinet">
+        <div class="cabinet-top"><span><i></i> SYSTEM ONLINE</span><span>SECTOR <b id="sectorLabel">01</b></span></div>
+        <div class="hud">
+          <div class="hud-item"><span class="eyebrow">SCORE</span><strong id="score">000000</strong></div>
+          <div class="hud-item center"><span class="eyebrow">WAVE</span><strong id="wave">01</strong></div>
+          <div class="hud-item right"><span class="eyebrow">SHIPS</span><strong class="lives" id="lives">◆ ◆ ◆</strong></div>
+        </div>
+        <div class="canvas-wrap">
+          <canvas id="game" aria-label="Space shooter game. Move with arrow keys and press Space to fire." tabindex="0"></canvas>
+          <div class="screen-overlay" id="overlay">
+            <div class="overlay-content">
+              <div class="orbit-icon"><span>✦</span><i></i><b></b></div>
+              <div class="eyebrow" id="overlayEyebrow">INCOMING TRANSMISSION</div>
+              <h2 id="overlayTitle">Ready, pilot?</h2>
+              <p id="overlayText">The stars are counting on you.</p>
+              <button class="start-button" id="startButton">START GAME <span>↗</span></button>
+              <div class="overlay-foot" id="overlayFoot">PRESS ENTER TO BEGIN</div>
+            </div>
+          </div>
+        </div>
+        <div class="cabinet-bottom"><span>✦ &nbsp; ONE PILOT. ENDLESS SWARMS.</span><span>BEST SCORE <b id="cabinetBest">000000</b></span></div>
+      </div>
+
+      <aside class="side-panel right-panel">
+        <div class="eyebrow">YOUR OBJECTIVE</div>
+        <div class="objective-number">01<span>—</span>03</div>
+        <p class="objective-copy">Clear each wave before the invaders reach your ship.</p>
+        <div class="divider"></div>
+        <div class="eyebrow">THREAT LEVEL</div>
+        <div class="threat-bars" aria-label="Threat level increases each wave"><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="threat-label">INCREASING</div>
+        <div class="tip-card"><span class="tip-star">✳</span><div class="eyebrow">PILOT TIP</div><p>Keep moving. A still target is an easy target.</p></div>
+      </aside>
+    </section>
+    <footer class="page-footer"><span>MADE FOR THE LOVE OF ARCADE GAMES</span><span class="footer-center">INSERT COIN <b>·</b> SAVE THE GALAXY</span><span>© STARFALL 2025</span></footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
