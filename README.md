@@ -2,6 +2,8 @@
 
 A small, dependency free space shooter made with HTML, CSS, and vanilla JavaScript. Play in any modern browser or publish it with GitHub Pages.
 
+There is also a family adventure game featuring Criss, Mia, Superbol, Takumy, and Cookie in [`family-star-rescue/`](family-star-rescue/).
+
 ## Play locally
 
 Open `index.html` in a browser. Use **← / →** (or **A / D**) to move, **Space** to fire, and **P** to pause. On a touch screen, drag to move and tap to fire. Your best score is saved in the browser.

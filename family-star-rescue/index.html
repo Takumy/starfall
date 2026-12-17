@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10162b">
+  <title>Family Star Rescue</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="topbar">
+      <a class="brand" href="./"><span class="brand-star">✦</span> FAMILY STAR RESCUE</a>
+      <span class="tagline">A LITTLE ADVENTURE FOR THE WHOLE FAMILY</span>
+      <div class="top-right"><span class="sparkle">✧</span> THE STARWOOD</div>
+    </header>
+
+    <section class="game-layout">
+      <aside class="sidebar left-sidebar">
+        <div class="section-label">YOUR CREW <span>✦</span></div>
+        <div class="crew-list">
+          <button class="crew-card active" data-hero="0"><span class="portrait criss">C</span><span class="crew-meta"><b>Criss</b><small>HEARTSHIELD</small></span><kbd>1</kbd></button>
+          <button class="crew-card" data-hero="1"><span class="portrait mia">M</span><span class="crew-meta"><b>Mia</b><small>STAR SIGHT</small></span><kbd>2</kbd></button>
+          <button class="crew-card" data-hero="2"><span class="portrait superbol">S</span><span class="crew-meta"><b>Superbol</b><small>ROCK SMASH</small></span><kbd>3</kbd></button>
+          <button class="crew-card" data-hero="3"><span class="portrait takumy">T</span><span class="crew-meta"><b>Takumy</b><small>COMET DASH</small></span><kbd>4</kbd></button>
+        </div>
+        <div class="crew-note"><span>🐾</span> Cookie is right behind you!</div>
+        <div class="mission-card"><div class="section-label">THE MISSION</div><p>Five little stars have fallen across the Starwood. Find them, then bring them to the big star gate.</p><div class="star-count"><span id="starCount">✦ 0 / 5</span><div class="star-track"><i id="starProgress"></i></div></div></div>
+      </aside>
+
+      <section class="cabinet" aria-label="Family Star Rescue game">
+        <div class="cabinet-bar"><span><i class="status-dot"></i> ADVENTURE 01</span><span id="areaName">SUNNY CLEARING</span><span>✦ <b id="starHud">0 / 5</b></span></div>
+        <div class="canvas-wrap"><canvas id="game" aria-label="Family Star Rescue. Explore with arrow keys or WASD, switch heroes with keys 1 to 4, and press Space to use a hero's ability." tabindex="0"></canvas>
+          <div class="overlay" id="overlay"><div class="overlay-card"><div class="title-stars">✦ <span>✧</span> ✦</div><div class="eyebrow" id="overlayEyebrow">A FAMILY ADVENTURE</div><h1 id="overlayTitle">The stars<br><em>need a hand.</em></h1><p id="overlayText">Five fallen stars are scattered through the Starwood. Switch heroes to use their special talents, and Cookie will sniff out the way.</p><button id="playButton" class="play-button">LET'S GO <span>→</span></button><div class="overlay-hint" id="overlayHint">MOVE &nbsp; ARROWS / WASD <span>·</span> SWITCH &nbsp; 1—4 <span>·</span> SPECIAL &nbsp; SPACE</div></div></div>
+          <div class="toast" id="toast" aria-live="polite"></div>
+          <button class="touch-ability" id="touchAbility">USE SKILL ✨</button>
+        </div>
+        <div class="bottom-bar"><span>✿ &nbsp; MOVE TOGETHER, SAVE THE STARS</span><span id="abilityLabel">CRISS'S HEARTSHIELD <b>SPACE</b></span></div>
+      </section>
+
+      <aside class="sidebar right-sidebar">
+        <div class="section-label">HOW TO PLAY <span>✧</span></div>
+        <div class="how-row"><kbd>← ↑ ↓ →</kbd><p>Wander through the woods</p></div>
+        <div class="how-row"><kbd>1 — 4</kbd><p>Pick a family hero</p></div>
+        <div class="how-row"><kbd>SPACE</kbd><p>Use their special skill</p></div>
+        <div class="hint-card"><span class="hint-icon">✳</span><div class="section-label">COOKIE'S TIP</div><p id="tipText">Every hero has a different way to help. Try switching when the path gets tricky!</p></div>
+        <button id="restartButton" class="restart-button">↻ &nbsp; START OVER</button>
+      </aside>
+    </section>
+    <footer><span>MADE WITH LOVE & A LITTLE STAR MAGIC</span><span>CRISS · MIA · SUPERBOL · TAKUMY · COOKIE</span></footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
